@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "festadriveupload",
+  "private_key_id": "0c3e06373945da7af29e766e3d5070e95a22679a",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCf+NoHCmFVkFdN\nssyEI7Vy0nfCNto7/XffdndfiXKPiGKCgewKukuXCVVhbPJIGWFwZzwLV1Z1D17r\noliAf8hSv6vSRAHNJN/YYSa5aQlTFOHcFYUsb+IYoUPnVQPwKdcfN6vRl4q8rVKo\niRYrOE0Gti8p0g7bzb9vY9QkmVK2iDAf9zDCFAIxMoyadsZqqWaQ4Rx7ZU5/qxtp\n+JP/0F28swN6txYdsp9qniBAEg5WiQamWrzPEjNAWOye4eHQqewsdxM09jYBZoSa\n6nA4Nvy7rmzno1dJ4NtRob7xcZjR1usRmtJBbiiaYOx5/55ly/CRn07Yvi6TCRkn\nWS0vE8IfAgMBAAECggEABXaZIWmD4uwwfaRF8T7LUQvVmQV9F/dkztMWAU8VG5nI\nzDQ3U9Z2va81vFrF+I+oP4Pvx+8Cj2woDbkppg4rf2rf+vpZyE6uFOviR8TsvDwv\nEE147/EGmvukCJRMJ/ORfZWfUx3X+x6xrcwsX3by8zXpPm7vLG108yZgMAE/ZHL1\nHCnN5rshgXG/db/C7b+clntU9t4yRruM8ta39xHG3i72tS+eTfBefmTGveMhaIKu\ngU2U31XtYeyY5iUMzMEf1Mn0GKjw4agoWm8gcHtkgt6A83OQ9L4a4r45FiNbKb0O\nz/Xym0KX2r6Dn3J/qNWQ/oYcRA8DajR7ZL9U+gMR4QKBgQDWeLVkelBsvPjHl/n1\nXIYDZJbFsvCD+ZSEC1LU8Sn14sBUd7e1DBTFIJQQfKXdlB2M1pHotGXdGVkQSJSB\ndpeevQRvwhVx9VoGGiOjoInHeZrXW0iMVZv+3F6aJaMiYHc7e2nQE8tL56oBqEey\n5Ebu1yWz048+OWcA3QRpXj4IbQKBgQC+8p8aSaRyHjcWYUg1ST3H4Ln+hbaqxA9E\nFBGwq3YafpGBaNcidfbE2CkARw5Fzfjgi9Abnv2RMEwxNE50JrwOdDFyB4jfHhsS\nMQ/sH16cJegOxhvRMwOlQFre6+gZ27Mj2Fxi/dWUwcqHEJI2/ShhNrrrQMjD9Oie\naMwv1+Z1OwKBgEptU02OINDLd24UcHrUY/FTe/sZkNvLxd1Y7KLXGh+pU+M8NHVQ\nvvh1yMw75XeSifqxD6t4xwzGWiELfvW6iP1eTObXrIeChH4vngSPlqCxs6lelTuW\nDe+Q3AeUXht07Iuo1VyPMfKib13p3w/WpkMGSKAyH7iRRQyIpppGSTK1AoGBAJVV\n/Ra7F5BkjyLCrI14HYhP+kbT3pvJQEM3CurH/lMUP8oc63w5E+i5Qb/E0qXHQ+ih\nj/26J4fAZSZqSR1QGe2X8//BYstUqUld85zwn7axcr7zM1g2dJhuL2N+zoRCreTP\n1tlYugxgT3u4exHkhgsZmbBZd2rCBJe3UFHuoX93AoGAW2z2lVVVekuYqxXS5Apc\nO9UiBQIkipjLpHvJ8Gx+ZPXxIDoSuIrX/8TTZxiEne0Ce9rUE/oGtajcRQ29+AUO\nWi9I/xzYSlStMmCdnaZPGYVD1gPNjQe1UHohkUk0Iaz5rl4Mkn0e9z2zpji1QgwX\nOcy2XnEmq+rVXsWINmg7jcA=\n-----END PRIVATE KEY-----\n",
+  "client_email": "uploader-festa@festadriveupload.iam.gserviceaccount.com",
+  "client_id": "112593741819137842109",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/uploader-festa%40festadriveupload.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
